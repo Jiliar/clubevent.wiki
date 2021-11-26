@@ -1,1 +1,0 @@
-MinTIC 2021 Project
